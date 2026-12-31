@@ -23,7 +23,7 @@ CCNA 200-301 v1.1 시험을 준비하면서 배운 내용과 실습을 정리하
 ### 1. Network Fundamentals (20%)
 
 - [x] 1.1 [네트워크 장비의 역할 (라우터, 스위치, 방화벽/IPS, AP, 컨트롤러, PoE)](notes/network-devices.md) (2026-12-30 완료)
-- [X] 1.2 [토폴로지 구조 (2계층, 3계층, 스파인-리프, WAN, SOHO, 클라우드)](notes/Topology logic.md) (2026-12-31 완료)
+- [x] 1.2 [토폴로지 구조 (2계층, 3계층, 스파인-리프, WAN, SOHO, 클라우드)](notes/topology-logic.md) (2026-12-31 완료)
 - [ ] 1.3 인터페이스와 케이블 종류
 - [ ] 1.4 인터페이스/케이블 문제 (충돌, 에러, duplex·speed 불일치)
 - [ ] 1.5 TCP와 UDP 비교
